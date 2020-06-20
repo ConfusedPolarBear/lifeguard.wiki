@@ -26,10 +26,8 @@ Warning: Code in this branch may be broken at any point, it is the active develo
 1. Clone the master branch and ``cd`` into it
 2. Run ``npm install`` to install webpack and vue.
 3. Run ``go build && npm run dev`` to compile the server and web UI.
-4. Rename ``example_config.ini`` to ``config.ini`` and replace the values with ``REPLACEME`` in them. **This will be automatic in a future release.**
-    - session_key is a 32 byte secure secret.
-    - admin is a bcrypt hash for the admin password.
-5. Run ``./lifeguard`` and, after some startup logs, should log a message similar to the following:
+4. Rename ``example_config.ini`` to ``config.ini``.
+5. Run ``./lifeguard``. On the first run, it will prompt you for an administrator password **without displaying what you type**. After the initial startup logs, you should see a message similar to the following:
 ```
 2020/06/19 14:43:42 server.go:63: Listening on port :5120, all interfaces
 ```
