@@ -25,7 +25,7 @@ Warning: Code in this branch may be broken at any point, it is the active develo
 
 1. Clone the master branch and ``cd`` into it
 2. Run ``npm install`` to install webpack and vue.
-3. Run ``go build && npm run dev`` to compile the server and web UI.
+3. Run ``make`` to run all unit tests, compile the server and web UI.
 4. Rename ``example_config.ini`` to ``config.ini``.
 5. Run ``./lifeguard``. On the first run, it will prompt you for an administrator password **without displaying what you type**. After the initial startup logs, you should see a message similar to the following:
 ```
